@@ -7,3 +7,6 @@
 [submodule "kryptalis.sandbox"]
 	path = kryptalis.sandbox
 	url = https://github.com/project-kryptalis/kryptalis.sandbox.git
+[submodule "kryptalis.core.window"]
+	path = kryptalis.core.window
+	url = https://github.com/project-kryptalis/kryptalis.core.window.git
