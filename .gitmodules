@@ -1,0 +1,9 @@
+[submodule "kryptalis.common"]
+	path = kryptalis.common
+	url = https://github.com/project-kryptalis/kryptalis.common.git
+[submodule "kryptalis.core.log"]
+	path = kryptalis.core.log
+	url = https://github.com/project-kryptalis/kryptalis.core.log.git
+[submodule "kryptalis.sandbox"]
+	path = kryptalis.sandbox
+	url = https://github.com/project-kryptalis/kryptalis.sandbox.git
